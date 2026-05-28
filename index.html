@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#07060f" />
+  <meta name="description" content="Neon Arcade — a hand-built collection of fast, juicy browser games. No installs, just press play." />
+  <title>NEON ARCADE</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%97%88%3C/text%3E%3C/svg%3E" />
+
+  <!-- Web fonts are a progressive enhancement; the design falls back to a
+       system font stack if the network blocks these. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <noscript>
+    <p style="padding:40px;text-align:center;color:#fff">Neon Arcade needs JavaScript enabled to run its games.</p>
+  </noscript>
+
+  <!-- core namespace + registry -->
+  <script src="js/arcade.js"></script>
+
+  <!-- engine -->
+  <script src="js/core/math.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/audio.js"></script>
+  <script src="js/core/canvas.js"></script>
+  <script src="js/core/loop.js"></script>
+  <script src="js/core/input.js"></script>
+  <script src="js/core/particles.js"></script>
+  <script src="js/core/shake.js"></script>
+
+  <!-- games (self-register on load) -->
+  <script src="js/games/neon-drift.js"></script>
+  <script src="js/games/merge-2048.js"></script>
+  <script src="js/games/neon-breakout.js"></script>
+  <script src="js/games/neon-snake.js"></script>
+
+  <!-- shell -->
+  <script src="js/router.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
